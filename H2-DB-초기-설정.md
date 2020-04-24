@@ -13,7 +13,7 @@ https://www.h2database.com/html/main.html
 # H2 서버모드 실행하기
 `/h2/bin/h2.sh` 또는 `/h2/bin/h2.bat`를 실행합니다!
 
-![자동으로 브라우저에 뜸](https://lh3.google.com/u/0/d/1NjP06b8UzgJunrY71IvxfD_SeejyIINB=w3840-h1794-iv2)
+![자동으로 브라우저에 뜸](https://lh3.google.com/u/0/d/1NjP06b8UzgJunrY71IvxfD_SeejyIINB=w3840-h1268-iv2)
 
 자동으로 브라우져에 콘솔이 실행됩니다.
 
