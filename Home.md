@@ -1,1 +1,3 @@
-Welcome to the training-jpa wiki!
+# 2020-04-28(화)
+- 테이블명 Order로 지정할 경우, 예약어라서 테이블 생성이 되지 않아 30분간 삽질함.
+- 테이블명은 Orders로 지정하도록 하자.
